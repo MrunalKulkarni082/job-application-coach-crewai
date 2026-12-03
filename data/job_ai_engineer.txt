@@ -1,0 +1,23 @@
+Junior AI Engineer, LedgerLeaf (fintech startup, Bengaluru, hybrid)
+
+About us: LedgerLeaf helps small businesses in India manage invoices and cash flow. We are building AI agents that read documents, answer customer questions and automate bookkeeping.
+
+What you will do
+- Build and ship LLM-powered features and agents (retrieval, tool use, structured outputs) in Python
+- Design evaluation sets and measure the quality of model outputs before release
+- Work with product and support teams to turn messy real workflows into reliable automations
+- Write clean APIs (FastAPI) and help deploy services with Docker on AWS
+
+Must have
+- Strong Python, including pandas
+- Hands-on experience building with LLMs or agent frameworks (e.g. LangChain, CrewAI, LlamaIndex)
+- Solid SQL
+- Understanding of how to evaluate ML or LLM outputs
+- Clear written communication
+
+Nice to have
+- FastAPI or another web framework
+- Docker and a cloud platform (AWS or GCP)
+- Experience with retrieval (vector databases, embeddings)
+- Background in finance, accounting or economics
+- Open source contributions or public projects

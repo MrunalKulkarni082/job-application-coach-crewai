@@ -1,0 +1,22 @@
+Data Analyst, Growth, ZipKart (quick commerce, Mumbai, on site)
+
+You will own the numbers behind our growth team: dashboards, experiments and deep dives that decide where we spend.
+
+Responsibilities
+- Build and maintain dashboards for orders, retention and delivery times
+- Design and analyse A/B tests on pricing and promotions
+- Answer ad hoc business questions quickly and present findings to leadership
+- Partner with engineering on event tracking and data quality
+
+Requirements
+- 1 to 3 years of experience in an analytics role
+- Expert SQL
+- Power BI or Tableau
+- Statistics for experiments (hypothesis tests, confidence intervals)
+- Python or R for analysis
+- Strong stakeholder communication
+
+Good to have
+- Experience in e-commerce or consumer apps
+- dbt or Airflow
+- Cohort and funnel analysis

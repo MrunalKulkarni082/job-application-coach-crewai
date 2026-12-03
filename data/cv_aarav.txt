@@ -1,0 +1,22 @@
+Aarav Mehta
+Bengaluru | aarav.mehta@example.com | github.com/example-aarav
+
+EDUCATION
+B.Tech, Computer Science, Example Institute of Technology, 2025, CGPA 8.4
+
+EXPERIENCE
+Machine Learning Intern, FinPilot Analytics (Jun 2024 to Dec 2024)
+- Built a document question answering bot over loan agreements using LangChain and a FAISS vector index
+- Wrote a test set of 120 questions and tracked answer accuracy, raising it from 61% to 83% by improving chunking
+- Exposed the bot through a FastAPI service used by 15 internal analysts
+- Cleaned and joined repayment data in pandas and SQL (PostgreSQL) for a default risk dashboard
+
+Teaching Assistant, Data Structures (Jan 2023 to May 2023)
+- Ran weekly lab sessions for 60 students and wrote auto-graded Python exercises
+
+PROJECTS
+- Expense categoriser: fine-tuned a small text classifier on 8,000 bank transactions (F1 0.91), deployed with Docker
+- Personal finance chatbot with tool calling over a budgeting spreadsheet
+
+SKILLS
+Python, pandas, scikit-learn, SQL, LangChain, FAISS, FastAPI, Docker, Git, Linux

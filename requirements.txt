@@ -1,0 +1,4 @@
+crewai>=1.0
+pypdf
+openai
+gradio

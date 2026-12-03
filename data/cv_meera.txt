@@ -1,0 +1,18 @@
+Meera Iyer
+Pune | meera.iyer@example.com
+
+EDUCATION
+M.A. Economics, Example University, 2026
+B.Com, Example College, 2024
+
+EXPERIENCE
+Research Assistant, Centre for Example Policy Studies (Aug 2025 to Mar 2026)
+- Cleaned household survey data for 12,000 families in Stata and Excel
+- Ran regressions on the effect of a cash transfer scheme and wrote a 20 page policy brief
+- Presented findings to a panel of 30 state officials
+
+Marketing Intern, Example Foods (May 2023 to Jul 2023)
+- Built weekly sales reports in Excel and tracked campaign results across 4 cities
+
+SKILLS
+Stata, Excel, basic Python, econometrics, report writing, public speaking
