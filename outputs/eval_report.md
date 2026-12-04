@@ -2,23 +2,23 @@
 
 Models: gpt-oss-120b, gpt-oss-20b, qwen3.8-27b on Groq. Checks passed: **27/27**.
 
-## AI engineer x Aarav: score 83 (PASS)
+## AI engineer x Aarav: score 89 (PASS)
 
 evidence valid ok, bullets honest ok, 5 interview questions ok, 'sql' judged met ok, 'llm' judged met ok, 'aws' judged missing/partial ok
 
 | Req | Need | Status | Evidence |
 |---|---|---|---|
-| Strong Python | must | met | Machine Learning Intern, FinPilot Analytics (Jun 2024 to Dec; Expense categoriser: fine-tuned a small text classifier on 8 |
+| Strong Python | must | met | Built a document question answering bot over loan agreements; Cleaned and joined repayment data in pandas and SQL (Postgre; Ran weekly lab sessions for 60 students and wrote auto-grade; Expense categoriser: fine-tuned a small text classifier on 8 |
 | pandas | must | met | Cleaned and joined repayment data in pandas and SQL (Postgre |
 | Hands-on experience building with LLMs or agent frameworks | must | met | Built a document question answering bot over loan agreements |
 | Solid SQL | must | met | Cleaned and joined repayment data in pandas and SQL (Postgre |
 | Understanding of how to evaluate ML or LLM outputs | must | met | Wrote a test set of 120 questions and tracked answer accurac |
-| Clear written communication | must | partial | Teaching Assistant, Data Structures (Jan 2023 to May 2023); Ran weekly lab sessions for 60 students and wrote auto-grade |
+| Clear written communication | must | met | Ran weekly lab sessions for 60 students and wrote auto-grade |
 | FastAPI or another web framework | nice | met | Exposed the bot through a FastAPI service used by 15 interna |
 | Docker | nice | met | Expense categoriser: fine-tuned a small text classifier on 8 |
 | Cloud platform (AWS or GCP) | nice | missing |  |
 | Experience with retrieval (vector databases, embeddings) | nice | met | Built a document question answering bot over loan agreements |
-| Background in finance, accounting or economics | nice | met | Machine Learning Intern, FinPilot Analytics (Jun 2024 to Dec; Cleaned and joined repayment data in pandas and SQL (Postgre |
+| Background in finance, accounting or economics | nice | met | Machine Learning Intern, FinPilot Analytics (Jun 2024 to Dec; Built a document question answering bot over loan agreements; Cleaned and joined repayment data in pandas and SQL (Postgre; Expense categoriser: fine-tuned a small text classifier on 8 |
 | Open source contributions or public projects | nice | missing |  |
 
 **Rewritten bullets**
@@ -34,11 +34,11 @@ evidence valid ok, bullets honest ok, 5 interview questions ok, 'sql' judged met
 
 **Interview questions**
 
-- [Gap] How would you explain the architecture of the document question answering bot you built at FinPilot Analytics to a non-technical stakeholder?
-- [Gap] Can you walk us through the steps you would take to deploy a FastAPI service on AWS, including any CI/CD considerations?
-- [Strength] In your internship, you improved the answer accuracy of the loan agreement bot from 61% to 83% by tweaking chunking. What specific chunking strategy did you use and why?
-- [Strength] Your expense categoriser achieved an F1 score of 0.91 on 8,000 transactions. How did you handle class imbalance and what evaluation metrics did you prioritize?
-- [Behavioural] Describe a time when you had to manage conflicting priorities during a project. How did you decide what to focus on and what was the outcome?
+- [Gap] How would you set up and manage a simple LLM inference pipeline on AWS SageMaker, including model deployment and scaling considerations?
+- [Gap] Describe how you would use GCP BigQuery and Cloud Functions to automate data ingestion for a financial risk dashboard.
+- [Strength] In your internship, you improved QA bot accuracy from 61% to 83% by refining chunking. What specific chunking strategy did you implement and why did it help?
+- [Strength] You deployed a fine‑tuned text classifier with Docker. Walk me through the Dockerfile and the steps you took to ensure reproducibility and efficient inference.
+- [Behavioural] Tell me about a time when you had to explain a complex technical solution to non‑technical stakeholders. How did you ensure they understood and were on board?
 
 ## AI engineer x Meera: score 22 (PASS)
 
@@ -64,7 +64,7 @@ evidence valid ok, bullets honest ok, 5 interview questions ok, 'llm' judged mis
 - Cleaned household survey data for 12,000 families in Stata and Excel
   → Cleaned household survey data for 12,000 families using Stata and Excel
 - Ran regressions on the effect of a cash transfer scheme and wrote a 20 page policy brief
-  → Ran regressions on cash transfer scheme impact and authored a 20-page policy brief
+  → Executed regressions on cash transfer scheme impacts and authored a 20‑page policy brief *(check these added words are true: Executed, impacts)*
 - Presented findings to a panel of 30 state officials
   → Presented findings to a panel of 30 state officials
 - Built weekly sales reports in Excel and tracked campaign results across 4 cities
@@ -78,7 +78,7 @@ evidence valid ok, bullets honest ok, 5 interview questions ok, 'llm' judged mis
 - [Strength] During your marketing internship, how did you use Excel to build weekly sales reports, and what specific metrics did you track across the four cities?
 - [Behavioural] Tell me about a time when you had to present complex data findings to a non-technical audience; how did you prepare and what was the outcome?
 
-## Data analyst x Meera: score 47 (PASS)
+## Data analyst x Meera: score 40 (PASS)
 
 evidence valid ok, bullets honest ok, 5 interview questions ok, 'sql' judged missing ok, 'tableau' judged missing ok, 'statistic' judged met/partial ok, 'communication' judged met/partial ok
 
@@ -90,20 +90,20 @@ evidence valid ok, bullets honest ok, 5 interview questions ok, 'sql' judged mis
 | Statistics for experiments (hypothesis tests, confidence intervals) | must | partial | Cleaned household survey data for 12,000 families in Stata a; Ran regressions on the effect of a cash transfer scheme and  |
 | Python or R for analysis | must | partial | Stata, Excel, basic Python, econometrics, report writing, pu |
 | Strong stakeholder communication | must | met | Presented findings to a panel of 30 state officials |
-| Experience in e-commerce or consumer apps | nice | partial | Marketing Intern, Example Foods (May 2023 to Jul 2023) |
+| Experience in e-commerce or consumer apps | nice | missing |  |
 | dbt or Airflow | nice | missing |  |
-| Cohort and funnel analysis | nice | partial | Built weekly sales reports in Excel and tracked campaign res |
+| Cohort and funnel analysis | nice | missing |  |
 
 **Rewritten bullets**
 
 - Cleaned household survey data for 12,000 families in Stata and Excel
   → Cleaned household survey data for 12,000 families using Stata and Excel
 - Ran regressions on the effect of a cash transfer scheme and wrote a 20 page policy brief
-  → Ran regressions on cash transfer scheme impact and authored a 20‑page policy brief
+  → Ran regressions on the effect of a cash transfer scheme and authored a 20‑page policy brief
 - Presented findings to a panel of 30 state officials
   → Presented findings to a panel of 30 state officials
 - Built weekly sales reports in Excel and tracked campaign results across 4 cities
-  → Built weekly sales reports in Excel and tracked campaign results across four cities
+  → Built weekly sales reports in Excel and tracked campaign results across 4 cities
 
 **Interview questions**
 
@@ -119,11 +119,11 @@ evidence valid ok, bullets honest ok, 5 interview questions ok, 'sql' judged met
 
 | Req | Need | Status | Evidence |
 |---|---|---|---|
-| 1 to 3 years of experience in an analytics role | must | missing | Machine Learning Intern, FinPilot Analytics (Jun 2024 to Dec; Exposed the bot through a FastAPI service used by 15 interna |
+| 1 to 3 years of experience in an analytics role | must | missing | Machine Learning Intern, FinPilot Analytics (Jun 2024 to Dec |
 | Expert SQL | must | partial | Cleaned and joined repayment data in pandas and SQL (Postgre |
 | Power BI or Tableau | must | missing |  |
 | Statistics for experiments (hypothesis tests, confidence intervals) | must | missing |  |
-| Python or R for analysis | must | met | Built a document question answering bot over loan agreements; Cleaned and joined repayment data in pandas and SQL (Postgre; Ran weekly lab sessions for 60 students and wrote auto-grade; Expense categoriser: fine-tuned a small text classifier on 8 |
+| Python or R for analysis | must | met | Ran weekly lab sessions for 60 students and wrote auto-grade; Expense categoriser: fine-tuned a small text classifier on 8; Personal finance chatbot with tool calling over a budgeting  |
 | Strong stakeholder communication | must | partial | Exposed the bot through a FastAPI service used by 15 interna |
 | Experience in e-commerce or consumer apps | nice | missing |  |
 | dbt or Airflow | nice | missing |  |
@@ -143,10 +143,10 @@ evidence valid ok, bullets honest ok, 5 interview questions ok, 'sql' judged met
 **Interview questions**
 
 - [Gap] How would you approach writing complex SQL queries to extract and aggregate data from a large PostgreSQL database, and can you give an example of a challenging query you wrote?
-- [Gap] Describe a time you designed and ran an A/B test or hypothesis test for a product feature; what statistical methods did you use and how did you interpret the results?
-- [Strength] In your FinPilot internship, you improved the QA bot's accuracy from 61% to 83% by refining chunking; can you walk us through the specific steps and Python techniques you used?
-- [Strength] You built an expense categoriser with an F1 score of 0.91; what preprocessing and feature engineering steps did you apply in pandas before training the model?
-- [Behavioural] Tell me about a situation where you had to explain a complex technical concept to non-technical stakeholders; how did you ensure they understood and what was the outcome?
+- [Gap] Describe a time you designed and ran an A/B test or hypothesis test. What statistical methods did you use and how did you interpret the results?
+- [Strength] In your internship at FinPilot Analytics, you improved the answer accuracy of a document QA bot from 61% to 83%. What specific data cleaning or feature engineering steps did you implement to achieve this?
+- [Strength] You mentioned cleaning and joining repayment data in pandas and SQL for a default risk dashboard. Walk me through your data pipeline from raw data to the final dashboard metrics.
+- [Behavioural] Tell me about a situation where you had to explain a complex technical solution to non-technical stakeholders. How did you ensure they understood and what was the outcome?
 
 ## Ranking and interview feedback
 
@@ -154,7 +154,7 @@ evidence valid ok, bullets honest ok, 5 interview questions ok, 'sql' judged met
 - strong answer scores higher: ok
 - model answer invents no numbers: ok
 
-Scores: {('AI engineer', 'Aarav'): 83, ('AI engineer', 'Meera'): 22, ('Data analyst', 'Meera'): 47, ('Data analyst', 'Aarav'): 27}
+Scores: {('AI engineer', 'Aarav'): 89, ('AI engineer', 'Meera'): 22, ('Data analyst', 'Meera'): 40, ('Data analyst', 'Aarav'): 27}
 
 Weak answer scores {'SITUATION': 1, 'TASK': 1, 'ACTION': 1, 'RESULT': 1, 'CLARITY': 1}, strong answer scores {'SITUATION': 5, 'TASK': 5, 'ACTION': 4, 'RESULT': 5, 'CLARITY': 5}.
 
