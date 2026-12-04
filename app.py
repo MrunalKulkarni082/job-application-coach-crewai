@@ -3,6 +3,7 @@
   python app.py      # http://localhost:7862
 """
 import os
+import time
 
 import gradio as gr
 
@@ -57,7 +58,17 @@ def run_coach(job, cv_text, cv_file):
             return f"Could not read the CV file: {e}", gr.update(), None
     if len((job or "").strip()) < 80 or len((cv_text or "").strip()) < 80:
         return "Please paste a full job post and a CV (or load a sample).", gr.update(), None
-    rep = coach(job[:8000], cv_text[:12000])
+    rep = None
+    for attempt in range(3):
+        try:
+            rep = coach(job[:8000], cv_text[:12000])
+            break
+        except Exception as e:            # usually a free-tier rate limit: wait and try again
+            err = e
+            time.sleep(8 * (attempt + 1))
+    if rep is None:
+        return (f"The AI models are busy right now (free tier limit). Please try again in a minute. "
+                f"<sub>{type(err).__name__}</sub>", gr.update(), None)
     qs = rep.questions or ["Tell me about yourself and why this role."]
     return render(rep), gr.update(choices=qs, value=qs[0]), rep.title
 
@@ -70,7 +81,14 @@ def run_feedback(question, answer, audio, title):
             return answer, f"Could not transcribe: {e}"
     if not question or len((answer or "").strip()) < 20:
         return answer, "Pick a question and give an answer of at least a couple of sentences."
-    f = answer_feedback(question, answer, title or "this role")
+    try:
+        f = answer_feedback(question, answer, title or "this role")
+    except Exception:
+        time.sleep(8)
+        try:
+            f = answer_feedback(question, answer, title or "this role")
+        except Exception as e:
+            return answer, f"The AI models are busy right now (free tier limit). Please try again in a minute. <sub>{type(e).__name__}</sub>"
     bars = "\n".join(f"| {k.title()} | {'●' * v}{'○' * (5 - v)} {v}/5 |" for k, v in f.scores.items())
     md = (f"| STAR part | Score |\n|---|---|\n{bars}\n\n**What worked**\n" + "\n".join(f"- {g}" for g in f.good) +
           "\n\n**Make it stronger**\n" + "\n".join(f"- {i}" for i in f.improve) +
@@ -112,4 +130,5 @@ with gr.Blocks(title="Job application coach") as demo:
 
 if __name__ == "__main__":
     demo.queue(default_concurrency_limit=2, max_size=20).launch(
-        server_name=os.getenv("HOST", "127.0.0.1"), server_port=int(os.getenv("PORT", "7862")))
+        server_name=os.getenv("HOST", "127.0.0.1"), server_port=int(os.getenv("PORT", "7862")),
+        share=os.getenv("SHARE") == "1")

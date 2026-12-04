@@ -25,7 +25,7 @@ with tempfile.TemporaryDirectory() as d:
         (shutil.copytree if src.is_dir() else shutil.copy)(src, d / item)
     shutil.rmtree(d / "job_coach" / "__pycache__", ignore_errors=True)
     (d / "README.md").write_text(
-        "---\ntitle: Job Application Coach\nemoji: 🎯\ncolorFrom: indigo\ncolorTo: green\nsdk: gradio\n"
+        "---\ntitle: Job Application Coach\nemoji: 🎯\ncolorFrom: indigo\ncolorTo: green\nsdk: gradio\nsdk_version: 6.33.0\npython_version: \"3.12\"\n"
         "app_file: app.py\npinned: false\nshort_description: CrewAI agents that match your CV to a job and run a mock interview\n---\n\n"
         "Code: https://github.com/MrunalKulkarni082/job-application-coach-crewai\n")
     api.upload_folder(folder_path=str(d), repo_id=repo, repo_type="space")
